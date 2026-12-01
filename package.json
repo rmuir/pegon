@@ -42,13 +42,13 @@
   "main": "./dist/extension.js",
   "devDependencies": {
     "@types/node": "24.19.2",
-    "@types/vscode": "1.145.0",
+    "@types/vscode": "1.146.0",
     "typescript": "7.0.2",
-    "oxlint": "1.92.0",
-    "oxlint-tsgolint": "7.0.2006"
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2008"
   },
   "dependencies": {
-    "vscode-languageclient": "11.0.0"
+    "vscode-languageclient": "11.0.1"
   },
   "contributes": {
     "semanticTokenScopes": [
