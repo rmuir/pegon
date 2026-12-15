@@ -43,9 +43,11 @@ jobs:
           - name: MacOS arm64
             runner: macos-26
             target: aarch64-apple-darwin
-          - name: Windows x64
-            runner: windows-2025
-            target: x86_64-pc-windows-msvc
+            # disabled until https://github.com/actions/runner-images/pull/15513 is fixed
+            # and the image propagated (which seems to take them a literal actual fucking eternity)
+            # - name: Windows x64
+            #  runner: windows-2025
+            #  target: x86_64-pc-windows-msvc
     timeout-minutes: 15
     steps:
       - name: Checkout repository
