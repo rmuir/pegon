@@ -245,7 +245,7 @@ impl Server {
                                 &cancel,
                                 &self.in_flight,
                                 id.clone(),
-                                error(id.clone(), ErrorCode::RequestFailed, format!("{err:#}")),
+                                error(id, ErrorCode::RequestFailed, format!("{err:#}")),
                             ))?;
                         }
                     }

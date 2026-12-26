@@ -1,4 +1,3 @@
-#![expect(clippy::unwrap_used, reason = "tests")]
 #![expect(clippy::tests_outside_test_module, reason = "false positive")]
 
 use core::sync::atomic::{AtomicU64, Ordering};

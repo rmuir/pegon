@@ -255,7 +255,7 @@ impl<'scope> Worker<'scope> {
             }
             // stop iterating if we've fixed it all, there's no reason to re-parse
             if all_fixed {
-                diagnostics = vec![];
+                diagnostics.clear();
                 break;
             }
         }
