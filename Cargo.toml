@@ -12,51 +12,6 @@ keywords = ["java", "language-server", "linter", "static-analysis"]
 categories = ["command-line-utilities", "development-tools", "text-editors"]
 exclude = [".*", "Makefile", "docs", "pyproject.toml", "uv.lock"]
 
-[workspace.lints.clippy]
-cargo = { level = "warn", priority = -1 }
-nursery = { level = "warn", priority = -1 }
-pedantic = { level = "warn", priority = -1 }
-restriction = { level = "warn", priority = -1 }
-
-# lots of the restriction ones are no good
-absolute_paths = "allow"
-arbitrary_source_item_ordering = "allow"
-assert_is_empty = "allow"
-blanket_clippy_restriction_lints = "allow"
-default_numeric_fallback = "allow"
-doc_paragraphs_missing_punctuation = "allow"
-else_if_without_else = "allow"
-implicit_return = "allow"
-little_endian_bytes = "allow"
-missing_assert_message = "allow"
-missing_docs_in_private_items = "allow"
-missing_inline_in_public_items = "allow"
-missing_panics_doc = "allow"
-missing_trait_methods = "allow"
-needless_raw_strings = "allow"
-pub_use = "allow"
-pub_with_shorthand = "allow"
-question_mark_used = "allow"
-rest_pattern_accessible_field = "allow"
-self_named_module_files = "allow"
-shadow_reuse = "allow"
-single_call_fn = "allow"
-std_instead_of_alloc = "allow"
-std_instead_of_core = "allow"
-too_many_lines = "allow"
-
-# or even just plain buggy
-inline_modules = "allow"
-
-# TODO: uses can be reduced
-as_conversions = "allow"
-expect_used = "allow"
-panic = "allow"
-pattern_type_mismatch = "allow"
-print_stderr = "allow"
-print_stdout = "allow"
-todo = "allow"
-
 [lib]
 path = "src/lib.rs"
 
@@ -120,6 +75,51 @@ tree-sitter-java-orchard = "=0.5.22"
 
 [lints]
 workspace = true
+
+[workspace.lints.clippy]
+cargo = { level = "warn", priority = -1 }
+nursery = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+restriction = { level = "warn", priority = -1 }
+
+# lots of the restriction ones are no good
+absolute_paths = "allow"
+arbitrary_source_item_ordering = "allow"
+assert_is_empty = "allow"
+blanket_clippy_restriction_lints = "allow"
+default_numeric_fallback = "allow"
+doc_paragraphs_missing_punctuation = "allow"
+else_if_without_else = "allow"
+implicit_return = "allow"
+little_endian_bytes = "allow"
+missing_assert_message = "allow"
+missing_docs_in_private_items = "allow"
+missing_inline_in_public_items = "allow"
+missing_panics_doc = "allow"
+missing_trait_methods = "allow"
+needless_raw_strings = "allow"
+pub_use = "allow"
+pub_with_shorthand = "allow"
+question_mark_used = "allow"
+rest_pattern_accessible_field = "allow"
+self_named_module_files = "allow"
+shadow_reuse = "allow"
+single_call_fn = "allow"
+std_instead_of_alloc = "allow"
+std_instead_of_core = "allow"
+too_many_lines = "allow"
+
+# or even just plain buggy
+inline_modules = "allow"
+
+# TODO: uses can be reduced
+as_conversions = "allow"
+expect_used = "allow"
+panic = "allow"
+pattern_type_mismatch = "allow"
+print_stderr = "allow"
+print_stdout = "allow"
+todo = "allow"
 
 [profile.dev]
 debug = "none"
