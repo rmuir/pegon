@@ -38,31 +38,31 @@ dev = [
   # github actions
   "actionlint-py==1.7.12.25",
   # yaml schema
-  "check-jsonschema==0.38.2",
+  "check-jsonschema==0.39.0",
   # commits
-  "committed==1.1.11",
+  "committed==1.1.12",
   # yaml formatting
   "google-yamlfmt==0.21.0",
   # git hooks and repository checks
-  "prek==0.5.7",
+  "prek==0.5.11",
   # markdown
-  "rumdl==0.3.0",
+  "rumdl==0.3.5",
   # bash in github actions
   "shellcheck-py==0.11.0.1",
   # toml
-  "tombi==1.9.5",
+  "tombi==1.11.3",
   # spelling
-  "typos==1.51.1",
+  "typos==1.52.2",
   # this file
   "validate-pyproject[all]==0.27",
   # yaml linting
   "yamllint==1.38.0",
   # github actions
-  "zizmor==1.31.1",
+  "zizmor==1.33.1",
 ]
 
 [build-system]
-requires = ["maturin==1.15.0"]
+requires = ["maturin==1.16.0"]
 build-backend = "maturin"
 
 [tool.maturin]
